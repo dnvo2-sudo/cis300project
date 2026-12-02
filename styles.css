@@ -92,6 +92,10 @@ p {
     box-shadow: 0 3px 10px rgba(13, 12, 20, 0.06);
 }
 
+.content-grid + .content-grid {
+    margin-top: 40px;
+}
+
 .left img {
     width: 100%;
     height: auto;
@@ -147,6 +151,14 @@ p {
     color: #b38389;
 }
 
+main video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
 .footer-content {
     display: grid;
     grid-template-columns: 40% 60%;
@@ -180,6 +192,15 @@ footer {
 
 .footer-left p {
     font-size: 0.85em;
+}
+
+.footer-left a {
+    color: #fbfbfc;
+    text-decoration: none;
+}
+
+.footer-left a:hover {
+    color: #b38389;
 }
 
 .footer-right {
@@ -242,4 +263,57 @@ tr:nth-child(even) {
 
 tr:nth-child(odd) {
     background-color: white;
+}
+
+fieldset {
+    margin: 20px 0;
+    padding: 18px;
+    border: 1px solid #cbabbd;
+    border-radius: 8px;
+}
+
+legend {
+    padding: 0 8px;
+    color: #7168a3;
+    font-weight: bold;
+}
+
+.survey-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin: 12px 0;
+}
+
+form label[for] {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 600px;
+    padding: 10px;
+    border: 1px solid #b8afc8;
+    border-radius: 5px;
+    font: inherit;
+}
+
+form button {
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #7168a3;
+    color: #fbfbfc;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #5d558b;
 }
